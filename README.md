@@ -1,7 +1,7 @@
 # Transportation Convenience Across 230 U.S. Cities
 
 A Transportation Convenience Score (0–100) that compares U.S. cities on public transit funding, transit ridership, and walkability, built for people who live without a car.
-**Quick read:** [Slides (PDF)](slides/transit-slides.pdf) · [Notebook (PDF)](docs/transit-notebook.pdf)
+[![Slides](https://img.shields.io/badge/Slides-PDF-red?logo=adobeacrobatreader)](slides/transit-slides.pdf) [![Notebook](https://img.shields.io/badge/Notebook-PDF-blue?logo=jupyter)](docs/transit-notebook.pdf)
 
 
 ---
