@@ -2,8 +2,6 @@
 
 A Transportation Convenience Score (0–100) that compares U.S. cities on public transit funding, transit ridership, and walkability, built for people who live without a car.
 
-**Links:** [Website](https://tobeyfung.github.io/780-transit/)
-
 ---
 
 ## Executive Summary
