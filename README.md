@@ -74,4 +74,4 @@ Across 230 cities, population growth from 2020 to 2023 and the change in score h
 
 ## Team
 
-Team 3: Ryan Jiang, Chenxi Wu, Jingyu Zhang, Tobey Fung
+Team 3: Ryan Jiang, Chenxi Wu, Jingyu Zhang, and Tobey Fung
