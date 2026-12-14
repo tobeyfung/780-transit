@@ -128,17 +128,6 @@ These are suggestions to explore, based on patterns in the 2020–2023 data. The
 
 ---
 
-## Repository
-
-| File | What it is |
-|---|---|
-| `A03-Transportation-Convenience-Across-US cities.ipynb` | Full analysis: cleaning, merging, scoring, and 15 charts |
-| `data/` | Input datasets |
-| `images/` | Charts and diagrams used on this page |
-| `index.html` | Same write-up as a GitHub Pages site |
-
-The notebook was written in Google Colab and reads from Google Drive paths (`/content/drive/...`). To run it elsewhere, update the file paths and download the datasets listed in its References section.
-
 ## Team
 
 Team 3: Ryan Jiang, Chenxi Wu, Jingyu Zhang, Tobey Fung
