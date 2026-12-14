@@ -141,6 +141,6 @@ The notebook was written in Google Colab and reads from Google Drive paths (`/co
 
 ## Team
 
-Team 3: Ryan Jiang, Chenxi Wu, Jingyu Zhang, Tobey Fung (Project Manager)
+Team 3: Ryan Jiang, Chenxi Wu, Jingyu Zhang, Tobey Fung
 
 Generative AI tools (Gemini, ChatGPT) were used for code assistance and phrasing. All data, visuals, and analyses come from the sources and notebook.
