@@ -10,10 +10,10 @@ A Transportation Convenience Score (0–100) that compares U.S. cities on public
 
 | **22** | **0.03** | **+58%** |
 |:---|:---|:---|
-| small and medium cities score at or above the big-city average of 32.1 | correlation between population growth and change in score | ridership change in big cities, 2020 to 2023 |
+| Small and medium cities score at or above the big-city average of 32.1 | Correlation between population growth and change in score | Ridership change in big cities, 2020 to 2023 |
 
-- **Score drivers:** walkability has the strongest correlation with the score (0.85), ahead of ridership (0.77) and funding (0.70).
-- **Regions:** the Northeast scores highest in every tier, and small Southern cities score lowest (15.3).
+- **Score drivers:** Walkability has the strongest correlation with the score (0.85), ahead of ridership (0.77) and funding (0.70).
+- **Regions:** The Northeast scores highest in every tier, and small Southern cities score lowest (15.3).
 
 ---
 
